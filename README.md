@@ -113,8 +113,8 @@ PHP applications are a major component of the web ecosystem and are frequently t
 - **Incident Response:** Structured recovery under production outage.  
 
 ---
-
-**php-security-remediation**  
+## 📸 Screenshots
+**Error Log**  
 ![Error Log](https://github.com/antwoinecollins/php-security-remediation/blob/main/php_sanitized.png)
 ---
 

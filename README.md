@@ -115,7 +115,7 @@ PHP applications are a major component of the web ecosystem and are frequently t
 ---
 
 **php-security-remediation**  
-![Error Log](https://github.com/antwoinecollins/Home-Cybersecurity-Lab/blob/main/HOME%20LAB3.1.jpeg?raw=true)
+![Error Log](https://github.com/antwoinecollins/php-security-remediation/blob/main/php_sanitized.png)
 ---
 
 ## 🔗 Author

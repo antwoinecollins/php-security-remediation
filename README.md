@@ -96,10 +96,10 @@ Upgrade the server’s PHP version from **7.4.33 → 8.3**, while maintaining **
 
 PHP applications are a major component of the web ecosystem and are frequently targeted by attackers. Without proper security measures, outdated or misconfigured PHP environments are vulnerable to:
 
-- **Unauthorized Access** — Attackers can gain entry into admin panels or backends.  
-- **Data Breaches & Corruption** — Sensitive customer or business data may be stolen, altered, or destroyed.  
-- **Website Defacement** — Public-facing sites can be altered to damage reputation or spread misinformation.  
-- **Full Server Compromise** — Exploiting unpatched PHP vulnerabilities can give attackers complete control of the host server.  
+- **Unauthorized Access**  Attackers can gain entry into admin panels or backends.  
+- **Data Breaches & Corruption**  Sensitive customer or business data may be stolen, altered, or destroyed.  
+- **Website Defacement**  Public-facing sites can be altered to damage reputation or spread misinformation.  
+- **Full Server Compromise**  Exploiting unpatched PHP vulnerabilities can give attackers complete control of the host server.  
 
 👉 This case study underscores that upgrading PHP isn’t just a compatibility task — it’s a **critical security measure** to protect data, users, and infrastructure.
 
@@ -116,7 +116,7 @@ PHP applications are a major component of the web ecosystem and are frequently t
 ## 📸 Screenshots
 **Error Log**  
 ![Error Log](https://github.com/antwoinecollins/php-security-remediation/blob/main/php_sanitized.png)
----
+
 
 ## 🔗 Author
 **Antwoine Collins**  
